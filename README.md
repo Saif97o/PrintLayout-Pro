@@ -6,7 +6,7 @@
 
 **One artwork. Every copy. Ready for production.**
 
-[![English](https://img.shields.io/badge/ENGLISH-SELECTED-0A6771?style=for-the-badge)](README.md) [![العربية](https://img.shields.io/badge/العربية-اقرأ%20بالعربية-143747?style=for-the-badge)](README.ar.md)
+<a href="README.md"><img src="assets/readme-buttons/lang-en-active.png" alt="English (selected)" width="152" height="32"></a> <a href="README.ar.md"><img src="assets/readme-buttons/lang-ar.png" alt="اقرأ بالعربية" width="152" height="32"></a>
 
 <a href="https://saif97o.github.io/PrintLayout-Pro/?lang=en"><img src="assets/launch.png" width="380" alt="Launch PrintLayout Pro"></a>
 

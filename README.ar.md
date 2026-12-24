@@ -6,7 +6,7 @@
 
 **تصميم واحد، نسخ مرتبة، إنتاج أدق.**
 
-[![العربية](https://img.shields.io/badge/العربية-محدد-0A6771?style=for-the-badge)](README.ar.md) [![English](https://img.shields.io/badge/ENGLISH-READ%20IN%20ENGLISH-143747?style=for-the-badge)](README.md)
+<a href="README.ar.md"><img src="assets/readme-buttons/lang-ar-active.png" alt="العربية (اللغة الحالية)" width="152" height="32"></a> <a href="README.md"><img src="assets/readme-buttons/lang-en.png" alt="Read in English" width="152" height="32"></a>
 
 <a href="https://saif97o.github.io/PrintLayout-Pro/?lang=ar"><img src="assets/launch.png" width="380" alt="ابدأ العمل على PrintLayout Pro"></a>
 
@@ -95,7 +95,7 @@
 
 <div align="center">
 
-[![ابدأ الآن](https://img.shields.io/badge/ابدأ%20العمل-PRINTLAYOUT%20PRO-0A6771?style=for-the-badge)](https://saif97o.github.io/PrintLayout-Pro/?lang=ar)
-[![المطور](https://img.shields.io/badge/المطور-SAIF%20SALAH-143747?style=for-the-badge)](https://github.com/Saif97o)
+<a href="https://saif97o.github.io/PrintLayout-Pro/?lang=ar"><img src="assets/readme-buttons/launch-ar.png" alt="ابدأ العمل" width="152" height="32"></a>
+<a href="https://github.com/Saif97o"><img src="assets/readme-buttons/developer-ar.png" alt="المطور: سيف صلاح" width="152" height="32"></a>
 
 </div>
