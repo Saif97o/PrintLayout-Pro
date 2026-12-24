@@ -2,109 +2,94 @@
 
 <img src="assets/banner.png" alt="PrintLayout Pro — professional print production and CMYK prepress" width="100%">
 
-<a href="https://saif97o.github.io/PrintLayout-Pro/"><img src="assets/launch.png" width="300" alt="OPEN PRINTLAYOUT PRO — افتح أداة التوزيع"></a>
+# PrintLayout Pro
 
-**Precision for every sheet. Control for every copy.**
+**One artwork. Every copy. Ready for production.**
 
-[English](#english) · [العربية](#العربية) · [Workflow](#workflow) · [Print-ready output](#print-ready-output) · [Copyright](#copyright)
+[![English](https://img.shields.io/badge/ENGLISH-SELECTED-0A6771?style=for-the-badge)](README.md) [![العربية](https://img.shields.io/badge/العربية-اقرأ%20بالعربية-143747?style=for-the-badge)](README.ar.md)
 
-![CMYK](https://img.shields.io/badge/CMYK-FOGRA39L-0A6771?style=flat-square) ![Export](https://img.shields.io/badge/EXPORT-PDF%20%7C%20TIFF-143747?style=flat-square) ![Quality](https://img.shields.io/badge/QUALITY-UP%20TO%20600%20DPI-9A7837?style=flat-square) ![Interface](https://img.shields.io/badge/UI-GLASS%20%7C%20RTL-448B8D?style=flat-square)
+<a href="https://saif97o.github.io/PrintLayout-Pro/?lang=en"><img src="assets/launch.png" width="380" alt="Launch PrintLayout Pro"></a>
+
+[Open in Arabic](https://saif97o.github.io/PrintLayout-Pro/?lang=ar) · [Quick start](#quick-start) · [Print specifications](#print-specifications) · [Ownership](#ownership)
+
+![CMYK](https://img.shields.io/badge/CMYK-FOGRA39L-0A6771?style=flat-square) ![Export](https://img.shields.io/badge/EXPORT-PDF%20%7C%20TIFF-143747?style=flat-square) ![Quality](https://img.shields.io/badge/QUALITY-UP%20TO%20600%20DPI-9A7837?style=flat-square) ![Languages](https://img.shields.io/badge/LANGUAGES-AR%20%7C%20EN-448B8D?style=flat-square)
 
 </div>
 
 ---
 
-## English
+## Built for print shops
 
-**PrintLayout Pro** is a browser-based prepress workspace designed for print shops, production designers and finishing teams. Turn a single artwork into precisely arranged sheets, apply sequential serial numbers and export four-channel CMYK print files—all without uploading customer artwork to a server.
+PrintLayout Pro transforms one artwork into a precise, numbered print run. Define the physical sheet and artwork dimensions in millimetres, control the margins and gaps, preview the layout and deliver four-channel CMYK files — locally in your browser.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/preview-dark.png">
-  <img alt="Actual PrintLayout Pro workspace: sheet preview, production controls and CMYK export" src="assets/preview-light.png" width="100%">
-</picture>
+<a href="https://saif97o.github.io/PrintLayout-Pro/?lang=en"><img src="assets/preview-en.jpg" alt="Actual English PrintLayout Pro interface, artwork settings, print sheet and export controls" width="100%"></a>
+
+| Production task | Capabilities |
+| --- | --- |
+| Sheet imposition | Presets or custom sizes, automatic grid, margins, gaps and alignment |
+| Serial numbering | Continuous ranges, leading zeroes, prefixes, suffixes and number placement |
+| Prepress | Crop marks, image-fit controls, artwork resolution warnings |
+| Export | CMYK PDF, TIFF and ZIP of individual TIFF pages; all, current or selected sheets |
+| Accessibility | Arabic RTL and English LTR, light/dark themes and optional glass effect |
+| Privacy | Files are processed on your device, not uploaded to a server |
+
+## Quick start
+
+[![Try the sample](https://img.shields.io/badge/TRY%20THE%20SAMPLE-OPEN%20WORKSPACE-0A6771?style=for-the-badge)](https://saif97o.github.io/PrintLayout-Pro/?lang=en)
+
+1. **Upload artwork** — choose or drag in an image, or click **Try sample** to practise.
+2. **Set dimensions** — choose the sheet preset or enter its width and height; enter the finished artwork size, margins and gaps in mm.
+3. **Number the copies** — open Numbering, enter the start and end, then select the number position, appearance and order.
+4. **Review & export** — check the sheet count, page preview and effective image resolution. Select the DPI and page range, then export PDF or TIFF.
 
 <details open>
-<summary><strong>What makes it useful in print production?</strong></summary>
+<summary><strong>Practical example: number 100 stickers</strong></summary>
 
-| Production task | PrintLayout Pro |
+| Setting | Value |
 | --- | --- |
-| Sheet planning | Custom sheet and artwork dimensions in millimetres |
-| Placement | Automatic rows, columns, margins and horizontal / vertical gaps |
-| Serial runs | Continuous numbering across sheets, zero padding, prefixes and suffixes |
-| Finishing | Optional crop marks, alignment and image fit controls |
-| Color output | Four-channel CMYK, embedded FOGRA39L Coated ICC profile |
-| File delivery | Multipage PDF, TIFF or individual TIFF pages in a ZIP |
-| Batch control | Export all pages, the current page, or a selected range |
-| Workspace | Arabic RTL interface, light and dark glass modes, optional solid surfaces |
+| Sheet | 185 × 220 mm |
+| Finished artwork | 35 × 35 mm |
+| Margins | 0 mm |
+| Horizontal / vertical gap | 15 mm |
+| Serial numbers | 1–100 |
+
+**Result:** 4 columns × 4 rows = 16 stickers per sheet. Seven sheets are required: six full sheets and four stickers on the last one.
 
 </details>
-
-## Workflow
-
-| 01 — Artwork | 02 — Imposition | 03 — Numbering | 04 — Output |
-| --- | --- | --- | --- |
-| Add the original design | Set sheet size, margins, artwork size and spacing | Select serial range and number placement | Preview the result and export PDF / TIFF |
 
 <details>
-<summary><strong>Example production run</strong></summary>
+<summary><strong>Language and display settings</strong></summary>
 
-A sheet measuring **185 × 220 mm**, a **35 × 35 mm** artwork, zero margins, and a **15 mm** gap gives a 4-column × 4-row grid: **16 copies per sheet**. Numbering 1–100 requires **7 sheets**, with four numbered copies on the last sheet.
+Select **عربي** or **EN** in the site header. The workspace switches direction and translates instructions, controls and output messages. Your selection is remembered in the same browser. The design and production settings stay in place. Use the theme and glass buttons to adjust the display; the exported print layout is unaffected.
 
 </details>
-
-## Print-ready output
-
-- Resolution options: 150, 200, 300, 400 and 600 DPI (subject to browser memory and page-size limits).
-- Four actual CMYK color channels and an embedded ICC profile; screen preview remains RGB.
-- PDF preserves the physical page dimensions; contents are raster-based, not editable vector artwork or certified PDF/X.
-- Confirm the FOGRA39L Coated profile with the print provider, especially for uncoated stock or different press conditions.
-- Uploaded images are processed locally in the browser; the static website does not upload or retain them.
 
 <details>
-<summary><strong>Supported artwork & troubleshooting</strong></summary>
+<summary><strong>Artwork and offline operation</strong></summary>
 
-- PNG, JPEG, WebP, BMP, SVG and GIF (static image rendering).
-- For very large or high-resolution jobs, reduce output DPI or export smaller ranges of pages.
-- For professional press workflows, check the exported dimensions, actual effective artwork resolution and output ICC profile before production.
-- To use the standalone application offline, download [index.html](index.html) and open it in a modern browser.
+Use PNG, JPEG, WebP, BMP, SVG or GIF (static rendering). To run offline, download the repository ZIP or the standalone <a href="https://raw.githubusercontent.com/Saif97o/PrintLayout-Pro/main/index.html">index.html</a> and open it in a modern browser. The included color conversion runs locally. Large jobs may need smaller export ranges or lower DPI.
 
 </details>
 
----
+## Print specifications
 
-## العربية
+- **Physical sizes:** millimetres; PDF retains the configured sheet dimensions.
+- **Color:** four actual CMYK channels with an embedded FOGRA39L Coated ICC profile. The screen preview remains RGB.
+- **Resolution:** 150, 200, 300, 400 or 600 DPI, subject to browser memory and page-size limits.
+- **PDF:** raster-based pages; not editable vector artwork or certified PDF/X.
+- **TIFF:** CMYK raster output with a profile and resolution metadata. Export individual pages in a ZIP or a multi-page TIFF as appropriate.
 
-**PrintLayout Pro** أداة متخصصة لإعداد التصاميم للطباعة داخل المتصفح، صُممت لتسهيل عمل المطابع والمصممين وفرق التنفيذ والإنتاج.
+> **Before printing:** verify physical dimensions, effective source resolution, crop allowance and the ICC profile with your print provider. FOGRA39L Coated may not be appropriate for all substrates or printing systems.
 
-<div dir="rtl">
-
-- تحديد مقاس الورقة والتصميم والهوامش والفراغات بالملم.
-- حساب توزيع النسخ تلقائياً مع معاينة الورقة.
-- ترقيم متسلسل يستمر بين الصفحات دون تكرار أو انقطاع.
-- التحكم بالخط واللون والحجم وموضع الرقم والبادئة واللاحقة.
-- تصدير PDF وTIFF بقنوات CMYK فعلية وبروفايل ICC مضمّن.
-- اختيار نطاق محدد من الصفحات للتصدير.
-- واجهة عربية زجاجية مع الوضعين الفاتح والداكن وخيار إيقاف الشفافية.
-- معالجة محلية داخل جهازك، دون رفع تصاميم الزبائن إلى الخادم.
-
-**تنبيه مطبعي:** تعتمد النتيجة على بروفايل FOGRA39L Coated للورق المطلي. لا تمثل صيغة PDF شهادة PDF/X، ويجب التحقق من توافق البروفايل والمقاس والدقة مع آلة الطباعة قبل الإنتاج.
-
-</div>
-
-<div align="center">
-<a href="https://saif97o.github.io/PrintLayout-Pro/"><img src="assets/launch.png" width="280" alt="ابدأ العمل على PrintLayout Pro"></a>
-</div>
-
----
-
-## Copyright
+## Ownership
 
 **© 2026 [Saif Salah](https://github.com/Saif97o) — All rights reserved in the original project.**
 
-Designed for print production by **Saif Salah ([@Saif97o](https://github.com/Saif97o))**.
-
-The public repository is not an open-source license. The application may be used to generate and print your own layouts; other rights are reserved as described in [LICENSE](LICENSE), subject to applicable law and GitHub platform terms. Third-party materials retain their original notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Designed for print production by **Saif Salah ([@Saif97o](https://github.com/Saif97o))**. The public repository is not an open-source license. Users may generate and print their own layouts; other rights are reserved under [LICENSE](LICENSE), subject to applicable law and GitHub platform terms. Third-party materials retain their notices — see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 <div align="center">
-<sub>PrintLayout Pro · Saif Salah · Prepress and print production</sub>
+
+[![Launch workspace](https://img.shields.io/badge/LAUNCH%20WORKSPACE-PRINTLAYOUT%20PRO-0A6771?style=for-the-badge)](https://saif97o.github.io/PrintLayout-Pro/?lang=en)
+[![Developer](https://img.shields.io/badge/DEVELOPER-SAIF%20SALAH-143747?style=for-the-badge)](https://github.com/Saif97o)
+
 </div>
