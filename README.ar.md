@@ -1,20 +1,19 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="press/night.svg">
+  <img src="press/day.svg" width="100%" alt="PrintLayout Pro · توزيع التصاميم وترقيم النسخ">
+</picture>
 
-<img src="assets/banner.png" alt="PrintLayout Pro — تجهيز التصاميم احترافياً للطباعة" width="100%">
+<p dir="rtl"><strong>جهّز ورقة كاملة من تصميم واحد، واضبط تسلسل الأرقام وعلامات القص قبل التصدير.</strong></p>
 
-# PrintLayout Pro
+Impose artwork, number each copy and export CMYK sheets as PDF or TIFF.
 
-**تصميم واحد، نسخ مرتبة، إنتاج أدق.**
+<p align="center">
+  <a href="https://saif97o.github.io/PrintLayout-Pro/?lang=ar"><img src="press/action.svg" width="360" alt="جهّز ورقة الطباعة · Lay out a sheet"></a>
+</p>
 
-<a href="README.ar.md"><img src="assets/readme-buttons/lang-ar-active.png" alt="العربية (اللغة الحالية)" width="152" height="32"></a> <a href="README.md"><img src="assets/readme-buttons/lang-en.png" alt="Read in English" width="152" height="32"></a>
+<p align="center"><code>HTML · JavaScript · CMYK</code></p>
 
-<a href="https://saif97o.github.io/PrintLayout-Pro/?lang=ar"><img src="assets/launch.png" width="380" alt="ابدأ العمل على PrintLayout Pro"></a>
-
-[افتح الأداة بالعربية](https://saif97o.github.io/PrintLayout-Pro/?lang=ar) · [افتح الأداة بالإنجليزية](https://saif97o.github.io/PrintLayout-Pro/?lang=en)
-
-![CMYK](https://img.shields.io/badge/CMYK-FOGRA39L-0A6771?style=flat-square) ![Export](https://img.shields.io/badge/EXPORT-PDF%20%7C%20TIFF-143747?style=flat-square) ![Quality](https://img.shields.io/badge/QUALITY-UP%20TO%20600%20DPI-9A7837?style=flat-square)
-
-</div>
+[English guide](README.md) · [الدليل العربي](README.ar.md)
 
 <div dir="rtl">
 
@@ -93,9 +92,6 @@
 
 </div>
 
-<div align="center">
+---
 
-<a href="https://saif97o.github.io/PrintLayout-Pro/?lang=ar"><img src="assets/readme-buttons/launch-ar.png" alt="ابدأ العمل" width="152" height="32"></a>
-<a href="https://github.com/Saif97o"><img src="assets/readme-buttons/developer-ar.png" alt="المطور: سيف صلاح" width="152" height="32"></a>
-
-</div>
+<p align="center"><sub>Designed &amp; Developed by Saif S. Seead &nbsp; · &nbsp; GitHub: @saifiv</sub></p>
